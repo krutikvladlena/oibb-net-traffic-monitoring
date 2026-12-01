@@ -1,5 +1,7 @@
 # Обеспечение сетевого трафика предприятия
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krutikvladlena/oibb-net-traffic-monitoring/blob/main/notebook/network_traffic_monitoring.ipynb)
+
 Учебный кейс по дисциплине **«Информационная безопасность бизнес-процессов»**  
 Направление: *Бизнес-информатика*, 4 курс  
 Предприятие: «ТехноПрофи» (200 сотрудников)
