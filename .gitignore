@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Colab
+.virtual_documents/
+
+# Секреты
+.env
+*.key
+*.pem
+
+# Логи (кроме демонстрационного)
+security_audit.log
+!results/security_audit.log
+
+# ОС
+.DS_Store
+Thumbs.db
